@@ -1,0 +1,7 @@
+{
+  "name": "WorkWise Philippines",
+  "description": "An AI-driven gig marketplace for digital and physical services in the Philippines, featuring smart skill matching, bidding, and escrow management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
